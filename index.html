@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="zh-Hant"><meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; manifest-src 'self'; worker-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; frame-src 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="viewport"  content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#104b45">
+<title>App Lab · 練習清單</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="192.png">
+<link rel="icon" href="192.png">
+<link rel="stylesheet" href="style.css">
+<script defer src="main.js"></script>
+<main>
+<header>◩　APP LAB　 /　 v0.1.1-uat.1</header>
+<h1>練習清單</h1>
+<p class="notice">合成測試專用 · 請勿輸入或匯入任何真實資料</p>
+<p id="hint"></p>
+<progress max="1" value="0"></progress>
+<form id="entry"><input id="title" required maxlength="100" aria-label="任務名稱" placeholder="例如：整理樣本卡片"><button id="save" disabled>新增</button></form>
+<button hidden id="cancel">取消編輯</button>
+<p role="status" id="status"></p>
+<section id="list"></section>
+<details><summary>本機備份與還原</summary>
+<p>備份為未加密 JSON。還原前請先下載現有清單。</p>
+<button id="download">下載備份</button>
+<p><label>預覽備份 <input type="file" id="file" accept=".json"></label></p>
+<pre id="preview"></pre><button hidden id="restore">確認覆蓋全部資料</button>
+</details>
+<footer>僅限虛構資料 · 清除網站資料會遺失清單<br><span id="network">正在準備離線檔案</span></footer>
+</main></html>

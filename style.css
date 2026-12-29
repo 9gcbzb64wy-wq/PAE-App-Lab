@@ -1,0 +1,23 @@
+*{box-sizing:border-box}
+body{margin:0;background:#f4f5ee;color:#153f3b;font:16px/1.6 system-ui,sans-serif}
+main{max-width:560px;margin:auto;padding:36px 18px}
+header,footer{font-size:13px;letter-spacing:1px;color:#42665f}
+h1{margin-bottom:0}p{margin:10px 0}
+progress{width:100%;accent-color:#198474;height:10px}
+form,article{display:flex;align-items:center;gap:6px}
+form{margin-top:24px}
+button,input,summary{font:inherit;min-height:46px;border:0;border-radius:12px;padding:10px;cursor:pointer}
+input{max-width:100%;background:white;border:1px solid #cad8d2}
+#title,strong{flex:1;min-width:0;overflow-wrap:anywhere}
+button{background:#e5efec;color:#134b45}
+#save,#download{background:#104b45;color:white;padding-inline:20px}
+#restore,.danger{color:#933425;background:#fff0ea}
+article,details{background:white;border-radius:16px;padding:10px;margin-bottom:10px}
+.done{text-decoration:line-through;color:#5a706c}
+details{margin:28px 0;padding:14px}
+summary{font-weight:bold}
+pre{white-space:pre-wrap;overflow-wrap:anywhere}
+#status{color:#934119}
+#hint{overflow-wrap:anywhere}
+
+.notice{color:#814021;background:#ffebd5;border-radius:12px;padding:12px}
